@@ -1,0 +1,160 @@
+{
+  "checked": "2026-12-14",
+  "note": "Live means the address loaded on the checked date. Sign-in app addresses are kept out of this public repo. No credentials, client data or unpublished preview links.",
+  "github_org": "luxoasisadvisoryservices-oss",
+  "apps": [
+    {
+      "id": "nest-match",
+      "name": "Nest Match",
+      "what": "B2B property marketplace, Dubai first",
+      "repo": "nest-match-52f06687",
+      "host": "Lovable (published, custom domain)",
+      "live_address": "https://nest-match.com",
+      "status": "live"
+    },
+    {
+      "id": "orl-website",
+      "name": "Oasis Revenue Lab website",
+      "what": "Revenue management for short-term rentals",
+      "repo": "oasis-revenue-lab",
+      "host": "Static site, host not stated in repo",
+      "live_address": "https://www.oasisrevenuelab.com",
+      "status": "live"
+    },
+    {
+      "id": "guestlab-website",
+      "name": "Oasis Guest Lab website (formerly Conviva)",
+      "what": "AI guest communication on WhatsApp",
+      "repo": "conviva-live",
+      "host": "Static site, host not stated in repo",
+      "live_address": "https://oasisguestlab.ai",
+      "status": "live"
+    },
+    {
+      "id": "advisory-website",
+      "name": "Lux Oasis Advisory & Services website",
+      "what": "Group site and business directory",
+      "repo": "lux-oasis-advisory-website",
+      "host": "Vercel",
+      "live_address": "https://luxoasisadvisory.com",
+      "status": "live"
+    },
+    {
+      "id": "lohh-website",
+      "name": "Lux Oasis Holiday Homes website",
+      "what": "Holiday homes for guests, management for owners",
+      "repo": "lohh-website",
+      "host": "Cloudflare Workers",
+      "live_address": "https://luxoasisholidayhomes.com",
+      "status": "live"
+    },
+    {
+      "id": "renovation-website",
+      "name": "Lux Oasis Interiors & Renovation website",
+      "what": "Renovation project management",
+      "repo": "lux-oasis-renovation",
+      "host": "Static site, host not stated in repo",
+      "live_address": "https://luxoasisrenovations.com",
+      "status": "live"
+    },
+    {
+      "id": "entertainment-website",
+      "name": "Lux Oasis Entertainment website",
+      "what": "Stage operations, crew and venue openings",
+      "repo": "lux-oasis-entertainment",
+      "host": "Vercel",
+      "live_address": "https://lux-oasis-entertainment.vercel.app",
+      "status": "live (custom domain luxoasisentertainment.com did not answer)"
+    },
+    {
+      "id": "control-tower",
+      "name": "Control Tower",
+      "what": "Portfolio dashboard, static snapshot",
+      "repo": "control-tower",
+      "host": "Vercel",
+      "live_address": "https://control-tower-lovat.vercel.app",
+      "status": "live"
+    },
+    {
+      "id": "orl-platform",
+      "name": "ORL platform",
+      "what": "Client dashboard, API and Telegram bots",
+      "repo": "orl",
+      "host": "Own server behind Caddy",
+      "live_address": null,
+      "status": "live, sign-in only"
+    },
+    {
+      "id": "landlord-desk",
+      "name": "Landlord Desk",
+      "what": "LOHH owner outreach workspace",
+      "repo": "lohh-owner-outreach",
+      "host": "Vercel + Turso",
+      "live_address": null,
+      "status": "live, sign-in only"
+    },
+    {
+      "id": "tripmyride",
+      "name": "TripMyRide",
+      "what": "Sports travel trip builder",
+      "repo": "tripmyride",
+      "host": "Cloudflare Worker (configured)",
+      "live_address": null,
+      "status": "no public address found"
+    },
+    {
+      "id": "orl-mobile-preview",
+      "name": "ORL Mobile Preview",
+      "what": "Phone preview of ORL dashboard, sample figures",
+      "repo": "Lovable only",
+      "host": "Lovable",
+      "live_address": null,
+      "status": "not published"
+    },
+    {
+      "id": "lux-oasis-ai-os",
+      "name": "Lux Oasis AI OS",
+      "what": "Internal agent and workflow tooling",
+      "repo": "lux-oasis-ai-os",
+      "host": null,
+      "live_address": null,
+      "status": "not deployed"
+    },
+    {
+      "id": "oasis-agents",
+      "name": "Oasis agents",
+      "what": "Earlier ORL revenue agent code",
+      "repo": "Oasis-agents",
+      "host": null,
+      "live_address": null,
+      "status": "superseded by orl"
+    },
+    {
+      "id": "conviva-onboarding",
+      "name": "Conviva unit onboarding page",
+      "what": "Single page form, April 2026",
+      "repo": "conviva-onboarding",
+      "host": null,
+      "live_address": null,
+      "status": "host not found"
+    },
+    {
+      "id": "simple-orl-preview",
+      "name": "SIMPLE ORL preview",
+      "what": "One-commit copy of the ORL website",
+      "repo": "SIMPLE-oasis-revenue-lab_21-PREVIEW",
+      "host": null,
+      "live_address": null,
+      "status": "not deployed"
+    },
+    {
+      "id": "nest-match-old",
+      "name": "Nest-Match (old repo)",
+      "what": "Empty",
+      "repo": "Nest-Match",
+      "host": null,
+      "live_address": null,
+      "status": "unused"
+    }
+  ]
+}
