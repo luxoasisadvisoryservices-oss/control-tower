@@ -45,7 +45,7 @@ window.CONTROL_TOWER_DATA = {
       next: ["After a successful test, reconcile guest-facing access instructions","Assess fit and unit economics before advancing a property"],
       blockers: ["No verified guest-card test result"],
       decisions: ["Use proof-gated, unit-level acquisition economics", "No public posting, spend or outbound without approval"],
-      docs: [["Scaling roadmap","./docs/LOHH_SCALING_ROADMAP_2026-07-05.md"],["Airbnb / Hostaway SOP","./docs/AIRBNB_HOSTAWAY_LIN_DAILY_OPS_SOP_SOURCE_2026-07-08.md"]]
+      docs: [["Scaling roadmap","./docs/LOHH_SCALING_ROADMAP_2026-07-05.md"],["Airbnb / Hostaway SOP","./docs/AIRBNB_HOSTAWAY_LIN_DAILY_OPS_SOP_SOURCE_2026-07-08.md"],["Landlord pipeline spec","./docs/LOHH_LANDLORD_PIPELINE_SPEC_2026-12-14.md"]]
     },
     {
       id: "guestlab", name: "Oasis Guest Lab", short: "Guest Lab", status: "In Progress", priority: "P1", owner: "Zuhair", team: ["Zuhair", "Damiano", "Lin", "Lia"], updated: "24 Nov 2026",
