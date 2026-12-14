@@ -179,6 +179,8 @@ window.CONTROL_TOWER_DATA = {
     {name:"Lia",initials:"LA",role:"Guest assistant product agent",assignments:["guestlab"],state:"Reported product-agent status · not live-verified"}
   ],
   files: [
+    {group:"Current",name:"Apps and where they are deployed",meta:"14 Dec 2026 · Markdown",url:"./docs/APPS_AND_DEPLOYMENTS.md"},
+    {group:"Current",name:"Apps and deployments (JSON for agents)",meta:"14 Dec 2026 · JSON",url:"./docs/apps.json"},
     {group:"Current",name:"Zuhair / Oasis Guest Lab Trello update",meta:"7 Sep · Markdown",url:"./docs/ZUHAIR_OASIS_GUEST_LAB_TRELLO_UPDATE_2026-09-07.md"},
     {group:"Current",name:"Luca / NHNCD partnership tracker",meta:"6 Sep · Markdown",url:"./docs/LUCA_NHNCD_PARTNERSHIP_CONTROL_TOWER_2026-09-06.md"},
     {group:"Current",name:"Luca / NHNCD partnership PDF",meta:"6 Sep · PDF",url:"./docs/LUCA_NHNCD_PARTNERSHIP_CONTROL_TOWER_2026-09-06.pdf"},
