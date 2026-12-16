@@ -59,15 +59,15 @@ window.CONTROL_TOWER_DATA = {
       docs: [["7 Sep Trello update","./docs/ZUHAIR_OASIS_GUEST_LAB_TRELLO_UPDATE_2026-09-07.md"],["Custom rebuild notes","./docs/ZUHAIR_CUSTOM_CONVIVA_REBUILD_MEETING_NOTES_2026-08-23.md"]]
     },
     {
-      id: "orl", name: "Oasis Revenue Lab", short: "ORL", status: "In Progress", priority: "P1", owner: "Damiano", team: ["Damiano", "Hermes"], updated: "24 Nov 2026",
+      id: "orl", name: "Oasis Revenue Lab", short: "ORL", status: "In Progress", priority: "P1", owner: "Damiano", team: ["Damiano", "Hermes"], updated: "16 Dec 2026",
       summary: "Dubai-first managed revenue: validate service economics and qualify operators.",
-      progress: null, latest: "The historical 100-prospect research target is complete, not evidence of outreach. Current priorities are pricing cost audit and managed operator outreach. Draft video needs review.",
+      progress: null, latest: "16 Dec: client pipeline refreshed. 23 prospects ranked, 4 warm, 5 outreach drafts ready for Damiano to send himself; nobody contacted. Pricing-only fee still to be set. Draft video needs review.",
       completed: ["Hybrid revenue-manager positioning documented", "PriceLabs/RevLabs research PDF published", "Dubai 100 qualification spec and stable-ID board created"],
       current: ["Audit delivery cost and margins before public prices or release","Prioritise warm, qualified operator outreach without price promises","Review draft marketing video before publication"],
-      next: ["Continue qualified private quote-based conversations","Keep outreach and paid-pilot outcomes distinct from research"],
+      next: ["Set the pricing-only fee, then send the top-5 outreach drafts","Continue qualified private quote-based conversations","Keep outreach and paid-pilot outcomes distinct from research"],
       blockers: ["Pricing costs and margins not verified for public release","Draft video not approved for publication"],
       decisions: ["Use Luna for routine ORL research", "Sell judgement and accountability, not generic AI access", "No unsupported performance, PriceLabs or revenue claims"],
-      docs: [["Dubai 100 prospect board","./docs/orl-dubai-100-prospects.html"],["Dubai 100 CSV","./docs/ORL_DUBAI_100_PROSPECTS.csv"],["Hybrid positioning","./docs/ORL_HYBRID_REVENUE_MANAGER_POSITIONING_2026-07-29.md"],["PriceLabs research","./docs/ORL_PRICELABS_VIDEO_RESEARCH_REVENUE_MANAGEMENT_CONSULTANCY_2026-09-04.md"]]
+      docs: [["Dubai 100 prospect board","./docs/orl-dubai-100-prospects.html"],["Dubai 100 CSV","./docs/ORL_DUBAI_100_PROSPECTS.csv"],["Hybrid positioning","./docs/ORL_HYBRID_REVENUE_MANAGER_POSITIONING_2026-07-29.md"],["PriceLabs research","./docs/ORL_PRICELABS_VIDEO_RESEARCH_REVENUE_MANAGEMENT_CONSULTANCY_2026-09-04.md"],["Client pipeline","./docs/ORL_CLIENT_PIPELINE_2026-12-16.md"]]
     },
     {
       id: "nest", name: "Nest Match", short: "Nest Match", status: "In Progress", priority: "P1", owner: "Damiano", team: ["Damiano", "Hermes", "Lin"], updated: "25 Oct 2026",
